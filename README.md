@@ -48,10 +48,12 @@ The [chapter map](#munson-chapter-map) shows where each Munson chapter is covere
 
 ```text
 fluids-study-archive/
-├── PURDUE_ME30900/     By-Unit/ (14 units)          Compiled/ (readings, notes, examples, notes book)
-├── MIT_1.060/          By-Unit/ (7 units + exams)   Compiled/ (notes, problem sets, solutions, recitations, exams)
-├── MIT_16.01_Fluids/   By-Unit/ (8 units + quizzes) Compiled/ (notes, problems, solutions, quizzes)
-└── MIT_2.25/           By-Unit/ (12 units)          Compiled/ (all problems, all solutions, class notes)
+├── PURDUE_ME30900/      14 units
+├── MIT_1.060/           7 units + exams
+├── MIT_16.01_Fluids/    8 units + quizzes
+└── MIT_2.25/            12 units
+
+Every course folder: By-Unit/  ·  Compiled/  ·  README.md
 ```
 
 ## Munson chapter map
