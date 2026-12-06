@@ -1,11 +1,16 @@
-# MIT 2.25 Advanced Fluid Mechanics — Fall 2013 (MIT OpenCourseWare)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/course-mit-225-dark.png">
+  <img src="../assets/course-mit-225-light.png" alt="MIT 2.25: Advanced Fluid Mechanics, Fall 2013, Prof. Gareth McKinley" width="100%">
+</picture>
+
+<sub>[← All courses](../README.md)</sub>
 
 Source: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/ · Prof. Gareth McKinley · CC BY-NC-SA 4.0
 
 | Folder | Contents |
 |---|---|
-| [단원별 (By unit)](단원별/) | 12 folders in OCW unit order. Each has the class notes (`Notes/`), the original problem and solution PDFs, and a README table pairing problems with solutions |
-| [합본 (Compiled)](합본/) | All problems in one PDF, all solutions in one PDF, and all class notes in one PDF (course order, bookmarked) |
+| [By-Unit](By-Unit/) | 12 folders in OCW unit order. Each has the class notes (`Notes/`), the original problem and solution PDFs, and a README table pairing problems with solutions |
+| [Compiled](Compiled/) | All problems in one PDF, all solutions in one PDF, and all class notes in one PDF (course order, bookmarked) |
 
 Where the problems come from:
 - **Shapiro & Sonin**, *Advanced Fluid Mechanics Problems*: 49 problems (file names `SS…`)

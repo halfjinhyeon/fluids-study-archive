@@ -1,11 +1,16 @@
-# Purdue ME 30900 — Introduction to Fluid Mechanics (Carl Wassgren)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/course-purdue-dark.png">
+  <img src="../assets/course-purdue-light.png" alt="Purdue ME 30900: Introduction to Fluid Mechanics, Prof. Carl Wassgren" width="100%">
+</picture>
+
+<sub>[← All courses](../README.md)</sub>
 
 Original course page: https://engineering.purdue.edu/~wassgren/teaching/ME30900/ (Spring 2021 version of the course)
 
 | Folder | Contents |
 |---|---|
-| [단원별 (By unit)](단원별/) | The 52 lecture topics grouped into 14 units. Each unit has the reading, lecture notes and worked examples (problem + solution) as PDFs, plus links to the lecture and example videos on YouTube |
-| [합본 (Compiled)](합본/) | Readings, lecture notes and examples merged in course order (examples in 2 parts), and Prof. Wassgren's full notes book in 4 volumes |
+| [By-Unit](By-Unit/) | The 52 lecture topics grouped into 14 units. Each unit has the reading, lecture notes and worked examples (problem + solution) as PDFs, plus links to the lecture and example videos on YouTube |
+| [Compiled](Compiled/) | Readings, lecture notes and examples merged in course order (examples in 2 parts), and Prof. Wassgren's full notes book in 4 volumes |
 
 - **Reading**: the textbook section for the topic (an excerpt from the notes book)
 - **Lecture Notes**: the handwritten lecture notes
