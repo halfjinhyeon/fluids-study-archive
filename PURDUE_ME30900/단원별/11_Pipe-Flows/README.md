@@ -1,6 +1,6 @@
-# 11 Pipe Flows — 관 유동
+# 11 Pipe Flows — Pipe flows
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Pipe Flows (Introduction)
 
@@ -14,7 +14,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](02_PipeFlows_EBE_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/olhMGpLwymA) (20:05)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [pipe_41](Examples/pipe_41.pdf) · ▶ [video](https://youtu.be/FetVvOCA548) (05:39)
 2. [pipe_42](Examples/pipe_42.pdf) · ▶ [video](https://youtu.be/tt0NvEgdXsk) (05:45)
@@ -26,7 +26,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_PipeFlows_Losses_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/XWFr0sViNX8) (76:36)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [pipe_43](Examples/pipe_43.pdf) · ▶ [video](https://youtu.be/P1SpEszVI5M) (07:36)
 2. [pipe_04](Examples/pipe_04.pdf) · ▶ [video](https://youtu.be/oC9-LRxYqFM) (28:25)
@@ -39,7 +39,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](04_PipeFlows_PipeSystems_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/Qu7uP_M-6sI) (18:14)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [pipe_03](Examples/pipe_03.pdf) · ▶ [video](https://youtu.be/6jWgPpJq_3s) (17:30)
 2. [pipe_05](Examples/pipe_05.pdf)

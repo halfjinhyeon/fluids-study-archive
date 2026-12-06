@@ -1,6 +1,6 @@
-# 05 Linear Momentum — 선운동량 (관성·비관성 좌표계)
+# 05 Linear Momentum — Linear momentum (inertial and non-inertial frames)
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Linear Momentum Equation for an Inertial FOR
 
@@ -8,7 +8,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](01_LinearMomentum_InertialFOR_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/50TDMfrGAZ0) (26:59)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [COLM_07](Examples/COLM_07.pdf)
 2. [COLM_09](Examples/COLM_09.pdf) · ▶ [video](https://youtu.be/yCiOfNZU4Vo) (14:48)
@@ -29,7 +29,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](02_LinearMomentum_NonInertialFOR_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/liH9Mv9q50s) (13:58)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [COLM_07b](Examples/COLM_07b.pdf) · ▶ [video](https://youtu.be/a9HZTu9x13I) (46:08)
 2. [COLM_12](Examples/COLM_12.pdf) · ▶ [video](https://youtu.be/EBTjxf5tSfs) (28:12)

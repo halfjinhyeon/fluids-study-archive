@@ -1,6 +1,6 @@
-# 04 Conservation of Mass — 질량 보존 (레이놀즈 수송정리 포함)
+# 04 Conservation of Mass — Conservation of mass (incl. Reynolds transport theorem)
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. The Reynolds Transport Theorem *(Bonus)*
 
@@ -15,7 +15,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Lecture Video](https://youtu.be/ZoG907fFhg0) (40:57)
 - ▶ [Differential Control Volumes Introduction Video](https://youtu.be/8Pxean_e9gQ) (02:32)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [COM_02](Examples/COM_02.pdf)
 2. [COM_03](Examples/COM_03.pdf) · ▶ [video](https://youtu.be/nZ1cOeldyc8) (05:12)
@@ -42,7 +42,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_ContinuityEquation_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/TGYGd6PmKv0) (14:25)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [continuity_02](Examples/continuity_02.pdf) · ▶ [video](https://youtu.be/mkseNuP3pPg) (03:16)
 2. [continuity_05](Examples/continuity_05.pdf)

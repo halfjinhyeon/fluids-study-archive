@@ -1,6 +1,6 @@
-# 03 Inviscid Flow and Bernoulli — 비점성 유동·베르누이
+# 03 Inviscid Flow and Bernoulli — Inviscid flow and Bernoulli
 
-MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · 원본: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/inviscid-flow-and-bernoulli/
+MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · Source: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/inviscid-flow-and-bernoulli/
 
 ## Class Notes
 
@@ -9,11 +9,11 @@ MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · 원본: https://ocw.mit.edu/
 
 ## Problem Set 3
 
-| 문항 | 문제 | 풀이 |
+| Item | Problem | Solution |
 |---|---|---|
-| S&S 4.04 | [문제](PS03_SS4.04_Problem.pdf) | [풀이](PS03_SS4.04_Solution.pdf) |
-| S&S 4.05 | [문제](PS03_SS4.05_Problem.pdf) | [풀이](PS03_SS4.05_Solution.pdf) |
-| S&S 4.09 | [문제](PS03_SS4.09_Problem.pdf) | [풀이](PS03_SS4.09_Solution.pdf) |
-| S&S 4.11 | [문제](PS03_SS4.11_Problem.pdf) | [풀이](PS03_SS4.11_Solution.pdf) |
-| S&S 4.12 | [문제](PS03_SS4.12_Problem.pdf) | [풀이](PS03_SS4.12_Solution.pdf) |
-| S&S 4.19 | [문제](PS03_SS4.19_Problem.pdf) | [풀이](PS03_SS4.19_Solution.pdf) |
+| S&S 4.04 | [Problem](PS03_SS4.04_Problem.pdf) | [Solution](PS03_SS4.04_Solution.pdf) |
+| S&S 4.05 | [Problem](PS03_SS4.05_Problem.pdf) | [Solution](PS03_SS4.05_Solution.pdf) |
+| S&S 4.09 | [Problem](PS03_SS4.09_Problem.pdf) | [Solution](PS03_SS4.09_Solution.pdf) |
+| S&S 4.11 | [Problem](PS03_SS4.11_Problem.pdf) | [Solution](PS03_SS4.11_Solution.pdf) |
+| S&S 4.12 | [Problem](PS03_SS4.12_Problem.pdf) | [Solution](PS03_SS4.12_Solution.pdf) |
+| S&S 4.19 | [Problem](PS03_SS4.19_Problem.pdf) | [Solution](PS03_SS4.19_Solution.pdf) |

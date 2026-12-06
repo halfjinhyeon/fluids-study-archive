@@ -1,6 +1,6 @@
-# 01 Continuum and Kinematics — 연속체 관점·유동 기술
+# 01 Continuum and Kinematics — Continuum viewpoint and kinematics
 
-MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · 원본: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/the-continuum-viewpoint-and-the-equations-of-motion/
+MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · Source: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/pages/the-continuum-viewpoint-and-the-equations-of-motion/
 
 ## Class Notes
 
@@ -11,8 +11,8 @@ MIT OCW 2.25 Advanced Fluid Mechanics, Fall 2013 · 원본: https://ocw.mit.edu/
 
 ## Problem Set 1
 
-| 문항 | 문제 | 풀이 |
+| Item | Problem | Solution |
 |---|---|---|
-| Particle Kinematics | [문제](PS01_Particle-Kinematics_Problem.pdf) | [풀이](PS01_Particle-Kinematics_Solution.pdf) |
-| Problem 1.00 | [문제](PS01_Problem-1.00_Problem.pdf) | [풀이](PS01_Problem-1.00_Solution.pdf) |
-| Vector Calculus Review Problems | [문제](PS01_Vector-Calculus-Review-Problems_Problem.pdf) | [풀이](PS01_Vector-Calculus-Review-Problems_Solution.pdf) |
+| Particle Kinematics | [Problem](PS01_Particle-Kinematics_Problem.pdf) | [Solution](PS01_Particle-Kinematics_Solution.pdf) |
+| Problem 1.00 | [Problem](PS01_Problem-1.00_Problem.pdf) | [Solution](PS01_Problem-1.00_Solution.pdf) |
+| Vector Calculus Review Problems | [Problem](PS01_Vector-Calculus-Review-Problems_Problem.pdf) | [Solution](PS01_Vector-Calculus-Review-Problems_Solution.pdf) |

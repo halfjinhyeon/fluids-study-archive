@@ -1,19 +1,19 @@
 # MIT 2.25 Advanced Fluid Mechanics — Fall 2013 (MIT OpenCourseWare)
 
-원본: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/ · Prof. Gareth McKinley · CC BY-NC-SA 4.0
+Source: https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/ · Prof. Gareth McKinley · CC BY-NC-SA 4.0
 
-| | 내용 |
+| Folder | Contents |
 |---|---|
-| [단원별](단원별/) | OCW 단원 순서 12개 폴더. 단원마다 강의 노트(Notes/), 문제·풀이 원본 PDF, 문제-풀이 대응 표(README) |
-| [합본](합본/) | 전체 문제 1권, 전체 풀이 1권, 강의 노트 1권 (강의 순서, 책갈피) |
+| [단원별 (By unit)](단원별/) | 12 folders in OCW unit order. Each has the class notes (`Notes/`), the original problem and solution PDFs, and a README table pairing problems with solutions |
+| [합본 (Compiled)](합본/) | All problems in one PDF, all solutions in one PDF, and all class notes in one PDF (course order, bookmarked) |
 
-문제 출처
-- **Shapiro & Sonin**, *Advanced Fluid Mechanics Problems* — 49문항 (파일명 `SS`)
-- **Kundu & Cohen**, *Fluid Mechanics* 4th ed. — 6.4, 6.8, 6.14 (파일명 `KC`)
-- MIT 자체 문제 — Particle Kinematics, Problem 1.00, Vector Calculus Review, 2004 기말 Q2, Stokes 1·2번 문제, Viscous Decay of a Free Vortex(풀이 미공개), Magnus Effect, Boundary Layer on a Free Surface
-- 시험 — Quiz 1, Quiz 2, Final Exam(+공식집)과 풀이
+Where the problems come from:
+- **Shapiro & Sonin**, *Advanced Fluid Mechanics Problems*: 49 problems (file names `SS…`)
+- **Kundu & Cohen**, *Fluid Mechanics*, 4th ed.: 6.4, 6.8, 6.14 (file names `KC…`)
+- MIT's own problems: Particle Kinematics, Problem 1.00, Vector Calculus Review, 2004 final Q2, Stokes problems 1 and 2, Viscous Decay of a Free Vortex (no solution published), Magnus Effect, Boundary Layer on a Free Surface
+- Exams: Quiz 1, Quiz 2, and the final exam (with equation sheet), with solutions
 
-풀이는 MIT 2.25 수업에서 낸 풀이입니다(교재 공식 풀이가 아님).
+The solutions were written for the MIT 2.25 class. They are not the textbooks' official solutions.
 
-**출처 표기:** Gareth McKinley. *2.25 Advanced Fluid Mechanics.* Fall 2013. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.
-이 폴더의 파일과 합본·재정리본은 [CC BY-NC-SA 4.0](LICENSE.md) 조건으로 배포합니다.
+**Attribution:** Gareth McKinley. *2.25 Advanced Fluid Mechanics.* Fall 2013. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.
+The files in this folder, and the compilations and reorganization made here, are distributed under [CC BY-NC-SA 4.0](LICENSE.md).

@@ -1,6 +1,6 @@
-# 08 Dimensional Analysis — 차원 해석·상사
+# 08 Dimensional Analysis — Dimensional analysis and similitude
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Dimensional Analysis (Introduction)
 
@@ -20,7 +20,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_DimensionalAnalysis_ModelingAndSimilarity_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/ltauzBcKttM) (27:22)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [dim_anal_01](Examples/dim_anal_01.pdf)
 2. [dim_anal_03](Examples/dim_anal_03.pdf) · ▶ [video](https://youtu.be/9vWyVCXTnJM) (20:52)
@@ -43,6 +43,6 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](04_DimensionalAnalysis_DimensionlessGoverningEqs_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/MrON2JrNy84) (45:06)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [dim_anal_15](Examples/dim_anal_15.pdf) · ▶ [video](https://youtu.be/XJ4aFij8U3Y) (19:02)

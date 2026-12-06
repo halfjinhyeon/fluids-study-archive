@@ -1,15 +1,23 @@
-# Purdue ME 30900 — 합본
+# Purdue ME 30900 — Compiled (합본)
 
-모두 강의 순서(단원 → 주제)이고 PDF 책갈피가 달려 있습니다.
+Everything is in course order (unit → topic) with PDF bookmarks.
 
-| 파일 | 내용 | 쪽 | 크기 |
+| File | Contents | Pages | Size |
 |---|---|---|---|
-| [ME30900_Readings_All.pdf](ME30900_Readings_All.pdf) | 주제별 Reading 전체 | 179 | 75 MB |
-| [ME30900_LectureNotes_All.pdf](ME30900_LectureNotes_All.pdf) | Lecture Notes 전체 | 178 | 48 MB |
-| [ME30900_Examples_Part1_Units01-09.pdf](ME30900_Examples_Part1_Units01-09.pdf) | 예제 1권: 기초 ~ 경계층 (문제+풀이) | 486 | 72 MB |
-| [ME30900_Examples_Part2_Units10-14.pdf](ME30900_Examples_Part2_Units10-14.pdf) | 예제 2권: 양력·항력 ~ 압축성 유동 (문제+풀이) | 247 | 32 MB |
-| [Wassgren 통합 노트 (Releases)](https://github.com/halfjinhyeon/fluids-study-archive/releases/download/purdue-notes/NotesOnThermodynamicsFluidMechanicsAndGasDynamics_Wassgren.pdf) | *Notes on Thermodynamics, Fluid Mechanics, and Gas Dynamics* — 13장, 1,682쪽 | 1,682 | 322 MB |
+| [ME30900_Readings_All.pdf](ME30900_Readings_All.pdf) | All topic readings | 179 | 75 MB |
+| [ME30900_LectureNotes_All.pdf](ME30900_LectureNotes_All.pdf) | All lecture notes | 178 | 48 MB |
+| [ME30900_Examples_Part1_Units01-09.pdf](ME30900_Examples_Part1_Units01-09.pdf) | Examples, part 1: basics → boundary layers (problems + solutions) | 486 | 72 MB |
+| [ME30900_Examples_Part2_Units10-14.pdf](ME30900_Examples_Part2_Units10-14.pdf) | Examples, part 2: lift and drag → compressible flow (problems + solutions) | 247 | 32 MB |
 
-예제는 GitHub 파일 한도(100 MB) 때문에 두 권으로 나눴습니다. 통합 노트는 같은 이유로 Releases에 올렸습니다.
+## Notes book
 
-통합 노트 목차: 1 The Basics · 2 Fluid Statics · 3 Introductory Thermodynamics · 4 Integral Analysis · 5 Differential Analysis · 6 Potential Flows · 7 Dimensional Analysis · 8 Solutions to the Navier-Stokes Equations · 9 Boundary Layers · 10 Introduction to Turbulence · 11 Pipe Flows · 12 Fluid Machinery · 13 Compressible Flow
+Carl Wassgren, *Notes on Thermodynamics, Fluid Mechanics, and Gas Dynamics*: 13 chapters, 1,682 pages. The single file is 322 MB, which is over GitHub's 100 MB per-file limit, so it is split at chapter boundaries into 4 volumes. Each volume has its own bookmarks.
+
+| File | Chapters | Pages | Size |
+|---|---|---|---|
+| [Wassgren_Notes_Vol1_Ch01-03.pdf](Wassgren_Notes_Vol1_Ch01-03.pdf) | 1 The Basics · 2 Fluid Statics · 3 Introductory Thermodynamics | 1–350 | 75 MB |
+| [Wassgren_Notes_Vol2_Ch04-06.pdf](Wassgren_Notes_Vol2_Ch04-06.pdf) | 4 Integral Analysis · 5 Differential Analysis · 6 Potential Flows | 351–792 | 84 MB |
+| [Wassgren_Notes_Vol3_Ch07-12.pdf](Wassgren_Notes_Vol3_Ch07-12.pdf) | 7 Dimensional Analysis · 8 Solutions to the Navier–Stokes Equations · 9 Boundary Layers · 10 Introduction to Turbulence · 11 Pipe Flows · 12 Fluid Machinery | 793–1174 | 76 MB |
+| [Wassgren_Notes_Vol4_Ch13.pdf](Wassgren_Notes_Vol4_Ch13.pdf) | 13 Compressible Flow (Gas Dynamics) | 1175–1682 | 88 MB |
+
+The examples are split into two parts for the same reason.

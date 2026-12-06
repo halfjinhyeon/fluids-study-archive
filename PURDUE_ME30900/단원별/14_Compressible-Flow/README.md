@@ -1,6 +1,6 @@
-# 14 Compressible Flow — 압축성 유동
+# 14 Compressible Flow — Compressible flow
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Compressible Flow (Introduction)
 
@@ -8,7 +8,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](01_CompressibleFlow_Introduction_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/JQRffQ5a-Rs) (03:22)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_40](Examples/comp_40.pdf) · ▶ [video](https://youtu.be/7MhjopPIetM) (09:44)
 
@@ -19,7 +19,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Lecture Video](https://youtu.be/wvcvr9IJQE0) (35:50)
 - ▶ [Speed of Sound Demonstration](https://youtu.be/9R4xhCoBz9Y) (10:12)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_03](Examples/comp_03.pdf)
 2. [mach_cone_01](Examples/mach_cone_01.pdf)
@@ -31,7 +31,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_CompressibleFlow_StagnationSonicConditions_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/BxgWIACZMVI) (31:30)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_41](Examples/comp_41.pdf)
 2. [isentropic1D_18](Examples/isentropic1D_18.pdf)
@@ -53,7 +53,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](04_CompressibleFlow_AreaChange_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/CAJZVjyETqQ) (39:26)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_25](Examples/comp_25.pdf) · ▶ [video](https://youtu.be/emglT-vKVmA) (16:09)
 2. [isentropic1D_07](Examples/isentropic1D_07.pdf) · ▶ [video](https://youtu.be/9YWhEotZHiw) (11:37)
@@ -66,7 +66,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](05_CompressibleFlow_ConvergingNozzle_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/QrZ1aUlyhIk) (34:02)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_02](Examples/comp_02.pdf) · ▶ [video](https://youtu.be/yCge25EldjY) (33:56)
 2. [isentropic1D_02](Examples/isentropic1D_02.pdf) · ▶ [video](https://youtu.be/6uPUWzn0jE4) (09:10)
@@ -80,7 +80,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](06_CompressibleFlow_NormalShocks_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/FE4MktFEv50) (29:14)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [normalshock_02](Examples/normalshock_02.pdf) · ▶ [video](https://youtu.be/CwrvQ2cdjl4) (13:00)
 2. [normalshock_04](Examples/normalshock_04.pdf) · ▶ [video](https://youtu.be/pex-DiC_OnA) (06:18)
@@ -98,7 +98,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Lecture Video](https://youtu.be/KRjA-mGwUs4) (51:27)
 - ▶ [Conclusion Video](https://youtu.be/DtDwBH2Wpi0) (03:16)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [comp_05](Examples/comp_05.pdf)
 2. [comp_15](Examples/comp_15.pdf) · ▶ [video](https://youtu.be/nD-3DbTDYqg) (17:17)

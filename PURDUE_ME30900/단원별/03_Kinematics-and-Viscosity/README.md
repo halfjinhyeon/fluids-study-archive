@@ -1,6 +1,6 @@
-# 03 Kinematics and Viscosity — 유동 기술·가시화·점성
+# 03 Kinematics and Viscosity — Flow description and visualization, viscosity
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Flow Visualization
 
@@ -8,7 +8,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](01_FlowVisualization_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/WsEWBn9R4ZY) (37:39)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [flowvis_03](Examples/flowvis_03.pdf)
 2. [flowvis_06](Examples/flowvis_06.pdf) · ▶ [video](https://youtu.be/2PMolyW39vI) (10:43)
@@ -29,7 +29,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](02_FluidParticleAcceleration_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/WZUFIGyupI0) (13:09)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [accel_06](Examples/accel_06.pdf) · ▶ [video](https://youtu.be/aExnd_aWpiU) (05:26)
 2. [accel_01](Examples/accel_01.pdf)
@@ -49,7 +49,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Non-Newtonian Fluids Video](https://youtu.be/dF11FxYG1BQ) (57:36) (bonus material - not required)
 - ▶ [Integral Control Volumes Introduction Video](https://youtu.be/SUSB9nGld1Q) (03:05)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [viscosity_01](Examples/viscosity_01.pdf) · ▶ [video](https://youtu.be/SOyUS9o-7fk) (06:45)
 2. [viscosity_07](Examples/viscosity_07.pdf)

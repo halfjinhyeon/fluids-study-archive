@@ -1,6 +1,6 @@
-# 02 Fluid Statics — 유체 정역학
+# 02 Fluid Statics — Hydrostatics, manometry, forces on submerged surfaces, buoyancy
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. The Hydrostatic Pressure Distribution
 
@@ -8,7 +8,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](01_HydrostaticPressureDistribution_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/X7tDHB4gkBQ) (34:38)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [manometry_03](Examples/manometry_03.pdf) · ▶ [video](https://youtu.be/Nh_L9v-Q3BU) (04:50)
 2. [manometry_02](Examples/manometry_02.pdf) · ▶ [video](https://youtu.be/8_zLL2AtKok) (03:49)
@@ -23,7 +23,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](02_BarometryAndManometry_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/uE4zzHnsACA) (25:57)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [manometry_08](Examples/manometry_08.pdf) · ▶ [video](https://youtu.be/JlLMKFguwmg) (03:45)
 2. [manometry_12](Examples/manometry_12.pdf) · ▶ [video](https://youtu.be/7MST9U4vnJU) (05:18)
@@ -40,7 +40,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_HydrostaticPressureForces_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/0yC89C5vdd0) (42:14)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [statics_07](Examples/statics_07.pdf)
 2. [statics_18](Examples/statics_18.pdf)
@@ -65,7 +65,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](04_BuoyantForce_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/Fz9og_SZocY) (17:04)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [statics_02](Examples/statics_02.pdf)
 2. [buoyancy_10](Examples/buoyancy_10.pdf)

@@ -1,15 +1,15 @@
 # Purdue ME 30900 — Introduction to Fluid Mechanics (Carl Wassgren)
 
-원본 강의 페이지: https://engineering.purdue.edu/~wassgren/teaching/ME30900/ (Spring 2021 학기 구성)
+Original course page: https://engineering.purdue.edu/~wassgren/teaching/ME30900/ (Spring 2021 version of the course)
 
-| | 내용 |
+| Folder | Contents |
 |---|---|
-| [단원별](단원별/) | 강의 주제 52개를 14개 단원으로 묶음. 단원마다 Reading, Lecture Notes, 예제(문제+풀이) PDF와 강의·예제 영상(YouTube) 링크 |
-| [합본](합본/) | 강의 순서대로 합친 Readings, Lecture Notes, 예제 2권, 그리고 Wassgren 통합 노트 |
+| [단원별 (By unit)](단원별/) | The 52 lecture topics grouped into 14 units. Each unit has the reading, lecture notes and worked examples (problem + solution) as PDFs, plus links to the lecture and example videos on YouTube |
+| [합본 (Compiled)](합본/) | Readings, lecture notes and examples merged in course order (examples in 2 parts), and Prof. Wassgren's full notes book in 4 volumes |
 
-- **Reading**: 해당 주제의 교재 발췌 (통합 노트의 일부)
-- **Lecture Notes**: 강의 판서 노트
-- **예제**: 1쪽이 문제, 이어서 BRIEF/DETAILED SOLUTION. 파일명(COLM_07 등)은 Purdue 원래 번호입니다.
-- 원래 강의의 Bonus Material(레이놀즈 수송정리, 유체 입자 가속도, 운동량·N–S 방정식, 측정 불확도, 비뉴턴 유체)은 관련 단원에 넣고 *(Bonus)*로 표시했습니다.
+- **Reading**: the textbook section for the topic (an excerpt from the notes book)
+- **Lecture Notes**: the handwritten lecture notes
+- **Examples**: page 1 is the problem, followed by a BRIEF and a DETAILED SOLUTION. File names (COLM_07 etc.) are Purdue's original numbers.
+- The course's Bonus Material (Reynolds transport theorem, acceleration of a fluid particle, momentum and Navier–Stokes equations, measurement uncertainty, non-Newtonian fluids) is placed in the related units and marked *(Bonus)*.
 
-© Carl Wassgren, Purdue University. 비상업적 학습용으로 정리한 사본이며, 저작권자가 요청하면 내립니다.
+© Carl Wassgren, Purdue University. This copy is organized for non-commercial study and will be taken down at the copyright holder's request.

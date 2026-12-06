@@ -1,11 +1,11 @@
-# MIT 2.25 (Fall 2013) — 합본
+# MIT 2.25 (Fall 2013) — Compiled (합본)
 
-강의 순서(Problem Set 1–13 → 시험)이고 PDF 책갈피가 달려 있습니다. 문제 파일과 풀이 파일의 책갈피 순서가 같습니다.
+Course order (Problem Sets 1–13, then the exams), with PDF bookmarks. The problems file and the solutions file are bookmarked in the same order.
 
-| 파일 | 내용 | 쪽 | 크기 |
+| File | Contents | Pages | Size |
 |---|---|---|---|
-| [MIT2.25_F13_all_problems.pdf](MIT2.25_F13_all_problems.pdf) | 모든 문제 65항목 (Problem Set 1–13, 퀴즈 1·2, 기말, 기말 공식집) | 89 | 9 MB |
-| [MIT2.25_F13_all_solutions.pdf](MIT2.25_F13_all_solutions.pdf) | 모든 풀이 64항목 (+ S&S 7.14 보충 노트) | 283 | 15 MB |
-| [MIT2.25_F13_class_notes.pdf](MIT2.25_F13_class_notes.pdf) | 강의 노트 전체 (중복 제외) | 139 | 8 MB |
+| [MIT2.25_F13_all_problems.pdf](MIT2.25_F13_all_problems.pdf) | All 65 problem items (Problem Sets 1–13, Quiz 1 and 2, final exam, final exam equation sheet) | 89 | 9 MB |
+| [MIT2.25_F13_all_solutions.pdf](MIT2.25_F13_all_solutions.pdf) | All 64 solutions (plus the S&S 7.14 extra notes) | 283 | 15 MB |
+| [MIT2.25_F13_class_notes.pdf](MIT2.25_F13_class_notes.pdf) | All class notes (duplicates removed) | 139 | 8 MB |
 
-문제·풀이 합본에서는 각 원본 PDF 끝의 MIT OpenCourseWare 안내 쪽을 빼고 맨 끝에 한 장만 남겼습니다. 라이선스: [CC BY-NC-SA 4.0](../LICENSE.md)
+In the problem and solution compilations, the MIT OpenCourseWare notice page at the end of each original PDF was removed and a single copy kept at the very end. License: [CC BY-NC-SA 4.0](../LICENSE.md)

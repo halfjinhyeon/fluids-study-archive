@@ -1,6 +1,6 @@
-# 07 Navier Stokes — 운동량 방정식·나비에–스토크스 방정식
+# 07 Navier Stokes — Momentum and Navier–Stokes equations
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Introduction to the Navier-Stokes Equations
 
@@ -20,7 +20,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Lecture Video](https://youtu.be/AuniShcrhAo) (40:32)
 - ▶ [Demonstration](https://youtu.be/p6ZUv730TOU) (41:08; The scaling analysis here is more advanced than what is expected for ME309.)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [NS_Equations_Example_01](Examples/NS_Equations_Example_01.pdf) · ▶ [video](https://youtu.be/2GYDH3FAGuM) (36:13)
 2. [NS_Equations_Example_02](Examples/NS_Equations_Example_02.pdf) · ▶ [video](https://youtu.be/X49L8jJKu-c) (41:29)

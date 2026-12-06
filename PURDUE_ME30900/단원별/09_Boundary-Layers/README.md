@@ -1,6 +1,6 @@
-# 09 Boundary Layers — 경계층
+# 09 Boundary Layers — Boundary layers
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Boundary Layers (Introduction)
 
@@ -14,7 +14,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](02_BoundaryLayer_Thicknesses_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/Dv62HKnLPzI) (42:33)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [BL_03](Examples/BL_03.pdf)
 2. [BL_04](Examples/BL_04.pdf) · ▶ [video](https://youtu.be/TKYRmqL1xGQ) (04:31)
@@ -25,7 +25,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_BoundaryLayer_LaminarBL_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/Az8hB-xw5HQ) (19:20)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [BL_01](Examples/BL_01.pdf)
 2. [BL_06](Examples/BL_06.pdf)
@@ -38,7 +38,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](04_BoundaryLayer_KMIE_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/TmXUvXNmQ8M) (27:10)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [BL_42](Examples/BL_42.pdf)
 2. [BL_02](Examples/BL_02.pdf) · ▶ [video](https://youtu.be/g2r4KOdA8MQ) (16:35)
@@ -50,7 +50,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](05_BoundaryLayer_TurbulentBL_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/ckuGv7cPnaU) (16:30)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [BL_05](Examples/BL_05.pdf)
 2. [BL_18](Examples/BL_18.pdf) · ▶ [video](https://youtu.be/UQS2bUAPF-w) (14:45)
@@ -64,6 +64,6 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](06_BoundaryLayer_PressureGradientEffects_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/I4gr-y8jyFM) (59:34)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [BL_32](Examples/BL_32.pdf) · ▶ [video](https://youtu.be/j1W7ylPSv-E) (08:17)

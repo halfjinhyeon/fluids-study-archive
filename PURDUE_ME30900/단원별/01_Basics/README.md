@@ -1,6 +1,6 @@
-# 01 Basics — 기초: 근사·단위·유체 성질·압력
+# 01 Basics — Approximations, units, fluid properties, pressure
 
-Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
+Purdue ME 30900 (Carl Wassgren) · Source: https://engineering.purdue.edu/~wassgren/teaching/ME30900/
 
 ## 1. Taylor Series Approximations
 
@@ -20,7 +20,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - [Lecture Notes](03_UnitsAndUnitConversions_LectureNotes.pdf)
 - ▶ [Lecture Video](https://youtu.be/03mA9nWwnSo) (07:13)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [UnitsAndUnitConversions_Example_01](Examples/UnitsAndUnitConversions_Example_01.pdf)
 2. [UnitsAndUnitConversions_Example_02](Examples/UnitsAndUnitConversions_Example_02.pdf)
@@ -44,7 +44,7 @@ Purdue ME 30900 (Carl Wassgren) · 원본: https://engineering.purdue.edu/~wassg
 - ▶ [Lecture Video 1](https://youtu.be/TuR_dZd3ksQ) (91:32)
 - ▶ [Lecture Video 2](https://youtu.be/1sjOwQLleIo) (23:28)
 
-예제 (문제 + 풀이):
+Examples (problem + solution):
 
 1. [uncertainty_05](Examples/uncertainty_05.pdf) · ▶ [video](https://youtu.be/gdUf9OUe4SY) (05:27)
 2. [uncertainty_10](Examples/uncertainty_10.pdf) · ▶ [video](https://youtu.be/QAFyM1V8_kw) (19:58)
